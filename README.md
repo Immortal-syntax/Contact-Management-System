@@ -64,3 +64,4 @@ python -m unittest discover -s tests -v
 ## Notes
 
 - Maintained by Swayam Kumar, Sumit Kushwaha, and Suhani K (Release v1.0).
+- All contact data is stored locally in `data/contacts.db` (ignored by Git).
