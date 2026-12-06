@@ -10,12 +10,14 @@ A beginner-friendly command-line **Contact Management System** built with **Pyth
 | Part 2 | Sumit Kushwaha | `feature/sumit-display-search` | Display all contacts, search contacts by name, empty/missing result handling, CLI UX improvements, tests |
 | Part 3 | Suhani K | `feature/suhani-update-integration` | Update contact phone number with validation, invalid selection handling, module integration, end-to-end tests, final docs |
 
-## Current Status (Part 1 Complete)
+## Current Status (Parts 1 & 2 Complete)
 
 - SQLite database initialization (`contacts` table in `data/contacts.db`)
 - Input validation for name, phone number, and optional email
 - Add-contact feature via CLI (`main.py`)
-- Unit tests covering database setup, validation, and contact insertion
+- Display all saved contacts in a formatted ASCII table (with empty-list handling)
+- Case-insensitive contact search by name (with missing-result handling)
+- Unit tests covering database setup, validation, contact insertion, display, and search
 
 ## Project Structure
 
@@ -28,10 +30,12 @@ Contact-Management-System/
 │   ├── __init__.py
 │   ├── database.py
 │   ├── validators.py
-│   └── add_contact.py
+│   ├── add_contact.py
+│   └── view_search.py
 └── tests/
     ├── __init__.py
-    └── test_part1_database_add.py
+    ├── test_part1_database_add.py
+    └── test_part2_view_search.py
 ```
 
 ## How to Run
