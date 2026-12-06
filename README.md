@@ -60,3 +60,7 @@ Follow the on-screen menu:
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## Notes
+
+- Maintained by Swayam Kumar, Sumit Kushwaha, and Suhani K (Release v1.0).
