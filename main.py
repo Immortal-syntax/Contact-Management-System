@@ -2,6 +2,7 @@
 
 from src.add_contact import add_contact_cli
 from src.database import DEFAULT_DB_PATH, initialize_database
+from src.update_contact import update_contact_phone_cli
 from src.view_search import display_all_contacts_cli, search_contacts_cli
 
 
@@ -13,7 +14,7 @@ def print_menu() -> None:
     print("1. Add Contact")
     print("2. Display All Contacts")
     print("3. Search Contact by Name")
-    print("4. Update Phone Number   (Part 3)")
+    print("4. Update Phone Number")
     print("5. Exit")
     print("====================================")
 
@@ -33,7 +34,7 @@ def main() -> None:
         elif choice == "3":
             search_contacts_cli(DEFAULT_DB_PATH)
         elif choice == "4":
-            print("\nUpdate Phone Number will be implemented in Part 3.")
+            update_contact_phone_cli(DEFAULT_DB_PATH)
         elif choice == "5":
             print("\nGoodbye!")
             break
