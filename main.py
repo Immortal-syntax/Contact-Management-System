@@ -2,6 +2,7 @@
 
 from src.add_contact import add_contact_cli
 from src.database import DEFAULT_DB_PATH, initialize_database
+from src.view_search import display_all_contacts_cli, search_contacts_cli
 
 
 def print_menu() -> None:
@@ -10,8 +11,8 @@ def print_menu() -> None:
     print("     CONTACT MANAGEMENT SYSTEM      ")
     print("====================================")
     print("1. Add Contact")
-    print("2. Display All Contacts  (Part 2)")
-    print("3. Search Contact by Name (Part 2)")
+    print("2. Display All Contacts")
+    print("3. Search Contact by Name")
     print("4. Update Phone Number   (Part 3)")
     print("5. Exit")
     print("====================================")
@@ -28,9 +29,9 @@ def main() -> None:
         if choice == "1":
             add_contact_cli(DEFAULT_DB_PATH)
         elif choice == "2":
-            print("\nDisplay All Contacts will be implemented in Part 2.")
+            display_all_contacts_cli(DEFAULT_DB_PATH)
         elif choice == "3":
-            print("\nSearch Contact by Name will be implemented in Part 2.")
+            search_contacts_cli(DEFAULT_DB_PATH)
         elif choice == "4":
             print("\nUpdate Phone Number will be implemented in Part 3.")
         elif choice == "5":
